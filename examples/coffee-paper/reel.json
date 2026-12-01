@@ -1,0 +1,216 @@
+{
+ "title": "Your coffee habit, priced",
+ "style": "paper",
+ "captionStyle": "pill",
+ "scenes": [
+  {
+   "id": "hook",
+   "say": "Your daily latte costs you *$1,642* a year.",
+   "captions": false,
+   "blocks": [
+    {
+     "type": "hero",
+     "icon": "coffee",
+     "at": -0.25,
+     "y": 470,
+     "size": 240
+    },
+    {
+     "type": "counter",
+     "to": 1642,
+     "prefix": "$",
+     "at": "word:costs",
+     "dur": 1.0,
+     "y": 980,
+     "size": 240,
+     "label": "per year, one latte a day"
+    }
+   ]
+  },
+  {
+   "id": "stack",
+   "say": "Add the pastry, the oat milk, the tip. It *adds* up.",
+   "in": "whip",
+   "blocks": [
+    {
+     "type": "stack",
+     "base": 1260,
+     "total": "$2,300",
+     "items": [
+      {
+       "text": "Latte  $4.50",
+       "at": 0
+      },
+      {
+       "text": "Pastry  $3.75",
+       "at": "word:pastry"
+      },
+      {
+       "text": "Oat milk  $0.80",
+       "at": "word:oat"
+      },
+      {
+       "text": "Tip  $1.00",
+       "at": "word:tip"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bars",
+   "say": "Here's what that same money buys instead.",
+   "in": "halftone",
+   "blocks": [
+    {
+     "type": "bars",
+     "title": "$2,300 a year buys\u2026",
+     "y": 760,
+     "prefix": "$",
+     "items": [
+      {
+       "label": "Espresso machine",
+       "value": 400,
+       "at": "word:same"
+      },
+      {
+       "label": "Beans for a year",
+       "value": 520,
+       "at": "word:money"
+      },
+      {
+       "label": "Left over",
+       "value": 1380,
+       "highlight": true,
+       "at": "word:instead"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crowd",
+   "say": "*One* in three people spends more than this.",
+   "blocks": [
+    {
+     "type": "crowd",
+     "total": 36,
+     "highlight": 12,
+     "cols": 6,
+     "at": 0,
+     "highlightAt": "word:three",
+     "label": "1 in 3",
+     "y": 700,
+     "labelAt": "word:more"
+    }
+   ]
+  },
+  {
+   "id": "gauge",
+   "say": "But it's not about guilt. It's about *habit*.",
+   "in": "zoom",
+   "blocks": [
+    {
+     "type": "gauge",
+     "value": 0.82,
+     "valueText": "82%",
+     "label": "of coffee runs are autopilot",
+     "at": 0,
+     "y": 640
+    },
+    {
+     "type": "headline",
+     "text": "It's about *habit*",
+     "at": "word:about",
+     "y": 1180,
+     "size": 96
+    }
+   ],
+   "captions": false
+  },
+  {
+   "id": "compare",
+   "say": "Swap three cafe days for home brew.",
+   "in": "slide",
+   "blocks": [
+    {
+     "type": "compare",
+     "at": 0,
+     "rightAt": "word:home",
+     "y": 760,
+     "left": {
+      "title": "Cafe x7",
+      "items": [
+       "$31 a week",
+       "15 min queue"
+      ]
+     },
+     "right": {
+      "title": "Cafe x4",
+      "items": [
+       "$17 a week",
+       "Same ritual"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "tracker",
+   "say": "Week one feels strange. By month two, it's automatic.",
+   "in": "whip",
+   "blocks": [
+    {
+     "type": "tracker",
+     "y": 760,
+     "steps": [
+      {
+       "label": "Week 1",
+       "sub": "feels strange",
+       "at": "word:week"
+      },
+      {
+       "label": "Week 3",
+       "sub": "new routine",
+       "at": "word:strange"
+      },
+      {
+       "label": "Month 2",
+       "sub": "automatic",
+       "at": "word:month"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "kick": [
+     "word:automatic"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "say": "Comment *BREW* for my two-minute home latte recipe.",
+   "in": "halftone",
+   "captions": false,
+   "blocks": [
+    {
+     "type": "cta",
+     "keyword": "BREW",
+     "text": "Comment",
+     "at": 0.05,
+     "y": 700,
+     "sub": "2-minute home latte"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "The math on a daily latte (it's not about guilt).",
+  "hashtags": [
+   "coffee",
+   "moneytips",
+   "habits"
+  ]
+ }
+}

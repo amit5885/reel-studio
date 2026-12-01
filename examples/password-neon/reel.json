@@ -1,0 +1,34 @@
+{
+ "title": "Where your password actually goes",
+ "style": "neon",
+ "captionStyle": "bold",
+ "scenes": [
+  { "id": "hook", "say": "Your password just traveled through *five* places.", "captions": false,
+    "camera": { "kick": ["word:five"] },
+    "blocks": [ { "type": "slam", "text": "5 STOPS", "at": -0.2, "marquee": true, "y": 700 },
+                { "type": "headline", "text": "Your password traveled through *five* places", "sync": true, "y": 1080, "size": 78 } ] },
+  { "id": "route", "say": "Your phone, the WiFi, the server, the database, and a backup.", "in": "zoom", "camera": { "focus": true },
+    "blocks": [ { "type": "route", "y": 760, "h": 920, "nodes": [
+      { "label": "Phone", "icon": "phone", "at": "word:phone" },
+      { "label": "WiFi", "icon": "globe", "at": "word:wifi" },
+      { "label": "Server", "icon": "gear", "at": "word:server" },
+      { "label": "Database", "icon": "lock", "at": "word:database" },
+      { "label": "Backup", "icon": "mail", "at": "word:backup" } ] } ] },
+  { "id": "terminal", "say": "If any one stores it in plain text, it's *gone*.", "in": "glitch",
+    "blocks": [ { "type": "terminal", "title": "users.db", "y": 740, "lines": [
+      { "text": "SELECT password FROM users;", "type": "cmd", "at": 0 },
+      { "text": "hunter2", "type": "out", "color": "bad", "at": "word:plain" },
+      { "text": "ilovemydog99", "type": "out", "color": "bad", "at": "word:text" },
+      { "text": "leaked: 2,401,113 rows", "type": "out", "color": "warn", "at": "word:gone" } ] } ] },
+  { "id": "orbit", "say": "And you reused it on nine other apps.", "in": "whip",
+    "blocks": [ { "type": "orbit", "y": 760, "r": 340, "center": { "label": "hunter2", "icon": "lock" }, "at": 0,
+      "items": [ { "label": "Bank", "at": "word:reused" }, { "label": "Email" }, { "label": "Amazon" }, { "label": "Uber" }, { "label": "Netflix", "at": "word:nine" }, { "label": "Work" } ] } ] },
+  { "id": "card", "say": "The fix takes two minutes: a *password* manager.", "in": "halftone",
+    "blocks": [ { "type": "card", "icon": "lock", "tag": "the fix", "title": "Use a *password* manager", "body": "One strong master password. Every app gets its own random one.", "at": "word:fix", "y": 740 } ] },
+  { "id": "shot", "say": "Turn on breach alerts in settings, right here.", "in": "slide",
+    "blocks": [ { "type": "image", "src": "settings.png", "frame": "phone", "y": 760, "at": 0, "focus": { "x": 0.5, "y": 0.58, "scale": 1.7, "at": "word:right" } } ] },
+  { "id": "cta", "say": "Comment *SAFE* and I'll send the setup guide.", "in": "zoom", "captions": false,
+    "blocks": [ { "type": "cta", "keyword": "SAFE", "text": "Comment", "at": 0.05, "y": 700, "sub": "2-minute setup guide" } ] }
+ ],
+ "post": { "caption": "Five stops. One weak link.", "hashtags": ["cybersecurity", "privacy", "techtips"] }
+}

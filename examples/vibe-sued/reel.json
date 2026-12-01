@@ -1,0 +1,206 @@
+{
+ "title": "Why vibe-coded apps get sued",
+ "style": "classic",
+ "captionStyle": "bold",
+ "scenes": [
+  {
+   "id": "hook",
+   "say": "Your vibe-coded app can get you *sued*.",
+   "captions": false,
+   "camera": {
+    "kick": [
+     "word:sued"
+    ],
+    "shake": [
+     "word:sued"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "hero",
+     "icon": "warning",
+     "at": -0.25,
+     "y": 520,
+     "size": 260
+    },
+    {
+     "type": "headline",
+     "text": "Your vibe-coded app can get you *sued*",
+     "sync": true,
+     "y": 1010,
+     "size": 104
+    }
+   ]
+  },
+  {
+   "id": "checkbox",
+   "say": "Not for bugs. For *one* missing checkbox.",
+   "in": "whip",
+   "blocks": [
+    {
+     "type": "checklist",
+     "y": 760,
+     "items": [
+      {
+       "text": "Login works",
+       "at": 0.1
+      },
+      {
+       "text": "Payments work",
+       "at": 0.35
+      },
+      {
+       "text": "Cookie consent",
+       "ok": false,
+       "at": "word:missing"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fine",
+   "say": "In Europe, fines go up to *four* percent of revenue.",
+   "in": "zoom",
+   "camera": {
+    "kick": [
+     "word:revenue"
+    ]
+   },
+   "blocks": [
+    {
+     "type": "hero",
+     "icon": "globe",
+     "at": 0,
+     "y": 420,
+     "size": 220,
+     "label": "In *Europe*"
+    },
+    {
+     "type": "counter",
+     "to": 4,
+     "suffix": "%",
+     "at": "word:four",
+     "dur": 0.7,
+     "y": 980,
+     "size": 260,
+     "label": "of global revenue"
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "say": "AI tools skip it, because you never asked.",
+   "in": "slide",
+   "blocks": [
+    {
+     "type": "phone",
+     "title": "AI builder",
+     "y": 740,
+     "messages": [
+      {
+       "from": "me",
+       "text": "build me a signup page",
+       "at": 0.15
+      },
+      {
+       "from": "them",
+       "text": "Done. It's live!",
+       "at": "word:because"
+      },
+      {
+       "from": "me",
+       "text": "wait, cookie consent?",
+       "at": "word:asked"
+      }
+     ]
+    }
+   ],
+   "camera": {
+    "kick": [
+     "word:never"
+    ],
+    "shake": [
+     {
+      "t": "word:never",
+      "amt": 0.5
+     }
+    ]
+   }
+  },
+  {
+   "id": "fix",
+   "say": "Add a cookie banner, a privacy page, and a *delete* button.",
+   "in": "halftone",
+   "blocks": [
+    {
+     "type": "checklist",
+     "title": "Before launch",
+     "y": 780,
+     "items": [
+      {
+       "text": "Cookie banner",
+       "at": "word:cookie"
+      },
+      {
+       "text": "Privacy page",
+       "at": "word:privacy"
+      },
+      {
+       "text": "Delete-my-data button",
+       "at": "word:delete"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trade",
+   "say": "Ten minutes now beats a lawyer later.",
+   "in": "whip",
+   "blocks": [
+    {
+     "type": "scale",
+     "left": {
+      "label": "10 min",
+      "icon": "clock",
+      "weight": 1
+     },
+     "right": {
+      "label": "Lawyer",
+      "icon": "dollar",
+      "weight": 5
+     },
+     "at": 0,
+     "tipAt": "word:lawyer",
+     "y": 640
+    }
+   ]
+  },
+  {
+   "id": "cta",
+   "say": "Comment *LEGAL* and I'll send my launch checklist.",
+   "in": "zoom",
+   "captions": false,
+   "blocks": [
+    {
+     "type": "cta",
+     "keyword": "LEGAL",
+     "text": "Comment",
+     "at": 0.05,
+     "y": 700,
+     "sub": "free launch checklist"
+    }
+   ]
+  }
+ ],
+ "post": {
+  "caption": "Your AI builder won't add this for you. Three things before you launch.",
+  "hashtags": [
+   "vibecoding",
+   "indiehackers",
+   "gdpr",
+   "buildinpublic"
+  ]
+ }
+}

@@ -1,0 +1,103 @@
+{
+ "title": "Custom block demo",
+ "style": "classic",
+ "scenes": [
+  {
+   "id": "hook",
+   "say": "Every shortcut you take adds a little *debt*.",
+   "captions": false,
+   "blocks": [
+    {
+     "type": "headline",
+     "text": "Every shortcut adds a little *debt*",
+     "sync": true,
+     "at": -0.25,
+     "y": 700
+    }
+   ]
+  },
+  {
+   "id": "tank",
+   "say": "Ship fast for a year, and the tank is nearly full.",
+   "in": "zoom",
+   "blocks": [
+    {
+     "type": "waterline",
+     "level": 0.86,
+     "label": "tech debt",
+     "at": 0,
+     "riseAt": "word:fast",
+     "y": 720
+    }
+   ],
+   "camera": {
+    "kick": [
+     "word:tank",
+     "word:full"
+    ]
+   }
+  },
+  {
+   "id": "breaks",
+   "say": "Then one tiny change breaks *three* things.",
+   "in": "glitch",
+   "blocks": [
+    {
+     "type": "checklist",
+     "items": [
+      {
+       "text": "Checkout",
+       "ok": false,
+       "at": "word:breaks"
+      },
+      {
+       "text": "Emails",
+       "ok": false,
+       "at": "word:three"
+      },
+      {
+       "text": "Login",
+       "ok": false,
+       "at": "word:things"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fix",
+   "say": "Pay a little back every Friday, and it never floods.",
+   "in": "whip",
+   "blocks": [
+    {
+     "type": "waterline",
+     "level": 0.3,
+     "label": "after 6 Fridays",
+     "at": 0,
+     "riseAt": "word:friday",
+     "y": 720
+    }
+   ],
+   "camera": {
+    "kick": [
+     "word:back",
+     "word:floods"
+    ]
+   }
+  },
+  {
+   "id": "cta",
+   "say": "Comment *DEBT* for my cleanup checklist.",
+   "in": "whip",
+   "captions": false,
+   "blocks": [
+    {
+     "type": "cta",
+     "keyword": "DEBT",
+     "at": 0.05,
+     "y": 700
+    }
+   ]
+  }
+ ]
+}

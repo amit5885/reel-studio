@@ -1,0 +1,14 @@
+{
+  "name": "reel-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "One prompt in, finished 1080x1920 animated reel out.",
+  "scripts": {
+    "doctor": "node tools/doctor.mjs",
+    "make": "node engine/make.mjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^0.1.65"
+  }
+}
